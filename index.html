@@ -70,62 +70,112 @@
       </div>
     </section>
 
+    <div class="ribbon" aria-hidden="true">
+      <div class="ribbon-track">
+        <span>Pasta fresca</span><i>✦</i><span>Family recipes</span><i>✦</i><span>Ingredients from Italy</span><i>✦</i><span>Local artisans</span><i>✦</i><span>A wine list for every plate</span><i>✦</i>
+        <span>Pasta fresca</span><i>✦</i><span>Family recipes</span><i>✦</i><span>Ingredients from Italy</span><i>✦</i><span>Local artisans</span><i>✦</i><span>A wine list for every plate</span><i>✦</i>
+      </div>
+    </div>
+
     <section class="story" id="story">
       <div class="container story-grid">
-        <div class="reveal">
-          <p class="eyebrow">Our story</p>
-          <h2>A family table, <em>a new chapter.</em></h2>
-        </div>
+        <figure class="story-media reveal">
+          <div class="arch"><img src="img/storefront.jpg" alt="The Ostuni restaurant front on Upper Richmond Road, with its dark green awning and warm lights" loading="lazy" width="722" height="368"></div>
+          <figcaption><span>277</span>Upper Richmond Road</figcaption>
+        </figure>
         <div class="story-text reveal">
-          <p>Ostuni is a family restaurant. The recipes come from home and have been passed down through generations, cooked the way they were taught.</p>
+          <p class="eyebrow"><span class="num">I</span>Our story</p>
+          <h2>A family table, <em>a new chapter.</em></h2>
+          <p class="dropcap">Ostuni is a family restaurant. The recipes come from home and have been passed down through generations, cooked the way they were taught.</p>
           <p>We bring ingredients from Italy and work with local artisans, so every plate tastes like it should. On Upper Richmond Road, this is where our new chapter begins.</p>
-          <ul class="pillars">
-            <li><b>Fresh</b><span>pasta</span></li>
-            <li><b>Italian</b><span>ingredients</span></li>
-            <li><b>Chosen</b><span>wines</span></li>
-          </ul>
+        </div>
+      </div>
+      <ul class="pillars container">
+        <li class="reveal">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 40c6-14 30-14 36 0M10 40h44M32 40v8M22 52h20M20 20c2 4 6 4 8 0s6-4 8 0 6 4 8 0" /></svg>
+          <b>Fresh</b><span>Pasta, rolled fresh</span>
+        </li>
+        <li class="reveal">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 54C22 42 34 26 54 10M24 40c-8 0-12-4-12-4s4-6 12-4M32 30c-2-8 2-12 2-12s6 2 6 10M40 22c6-6 12-4 12-4s-2 6-10 6" /><ellipse cx="22" cy="24" rx="5" ry="7" transform="rotate(-30 22 24)"/></svg>
+          <b>Italian</b><span>Ingredients &amp; local artisans</span>
+        </li>
+        <li class="reveal">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22 8h20c0 14-2 24-10 24S22 22 22 8zM32 32v20M22 54h20M23 18h18" /></svg>
+          <b>Chosen</b><span>Wines for every plate</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="evening" id="evening">
+      <div class="container">
+        <div class="sec-head center reveal">
+          <p class="eyebrow"><span class="num">II</span>The menu</p>
+          <h2>An evening, <em>course by course.</em></h2>
+          <div class="ornament" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+        </div>
+        <div class="menu-card reveal">
+          <div class="courses" role="tablist" aria-label="Courses">
+            <button role="tab" id="t-ant" aria-controls="p-ant" aria-selected="true"><span>I</span>Antipasti</button>
+            <button role="tab" id="t-pas" aria-controls="p-pas" aria-selected="false" tabindex="-1"><span>II</span>Pasta fresca</button>
+            <button role="tab" id="t-sec" aria-controls="p-sec" aria-selected="false" tabindex="-1"><span>III</span>Secondi</button>
+            <button role="tab" id="t-dol" aria-controls="p-dol" aria-selected="false" tabindex="-1"><span>IV</span>Dolci</button>
+            <button role="tab" id="t-bev" aria-controls="p-bev" aria-selected="false" tabindex="-1"><span>V</span>Bere</button>
+          </div>
+          <div class="panels">
+            <div class="panel" role="tabpanel" id="p-ant" aria-labelledby="t-ant">
+              <div class="plate" aria-hidden="true"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="78"/><circle cx="100" cy="100" r="60" class="thin"/><circle cx="92" cy="96" r="26"/><path d="M76 90c8-10 24-10 32 0M118 120c10 4 22 0 26-8M126 132c8 2 16-2 18-6"/><path d="M70 126c4-6 10-6 14 0s10 6 14 0" class="thin"/></svg></div>
+              <div class="dishes"><h3>To begin</h3><ul><li><b>Burrata</b><i></i><span>Soft, creamy and simple, the way it should be</span></li><li><b>Calamari</b><i></i><span>A favourite to share at the table</span></li></ul></div>
+            </div>
+            <div class="panel" role="tabpanel" id="p-pas" aria-labelledby="t-pas" hidden>
+              <div class="plate" aria-hidden="true"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="78"/><circle cx="100" cy="100" r="60" class="thin"/><path d="M70 104c10-22 50-22 60 0M74 112c12-18 40-18 52 0M64 100c12-34 60-34 72 0M80 118c8-10 32-10 40 0"/><path d="M100 20v44M92 20v24M108 20v24M92 44c0 6 16 6 16 0" class="thin"/></svg></div>
+              <div class="dishes"><h3>Made fresh</h3><ul><li><b>Tagliatelle</b><i></i><span>Rolled fresh, the heart of the menu</span></li><li><b>Pasta of the day</b><i></i><span>Ask what the kitchen is making tonight</span></li></ul></div>
+            </div>
+            <div class="panel" role="tabpanel" id="p-sec" aria-labelledby="t-sec" hidden>
+              <div class="plate" aria-hidden="true"><svg viewBox="0 0 200 200"><path d="M40 128h120M48 128c0-34 24-56 52-56s52 22 52 56M100 72v-10M92 60h16"/><path d="M34 140h132" class="thin"/><path d="M70 104c6-10 16-16 26-18" class="thin"/></svg></div>
+              <div class="dishes"><h3>Main courses</h3><ul><li><b>From the kitchen</b><i></i><span>Made with ingredients from Italy and local artisans</span></li></ul></div>
+            </div>
+            <div class="panel" role="tabpanel" id="p-dol" aria-labelledby="t-dol" hidden>
+              <div class="plate" aria-hidden="true"><svg viewBox="0 0 200 200"><path d="M56 120l44-40 44 40v24H56z"/><path d="M56 128h88M56 136h88M70 108h60M84 94h32" class="thin"/><path d="M40 150h120"/><circle cx="100" cy="66" r="6"/></svg></div>
+              <div class="dishes"><h3>To finish</h3><ul><li><b>Tiramisù</b><i></i><span>The Italian classic</span></li><li><b>Blood orange sorbet</b><i></i><span>Sicilian, bright and refreshing</span></li></ul></div>
+            </div>
+            <div class="panel" role="tabpanel" id="p-bev" aria-labelledby="t-bev" hidden>
+              <div class="plate" aria-hidden="true"><svg viewBox="0 0 200 200"><path d="M62 40h40c0 34-6 52-20 52S62 74 62 40zM82 92v56M66 150h32M64 58h36"/><path d="M118 70h30l-4 80h-22zM120 96h26" /><path d="M140 70l10-26M146 44h10" class="thin"/><circle cx="130" cy="84" r="4" class="thin"/></svg></div>
+              <div class="dishes"><h3>To drink</h3><ul><li><b>Spritz</b><i></i><span>The perfect start to the evening</span></li><li><b>Negroni</b><i></i><span>Bitter, bold, Italian</span></li><li><b>Wine list</b><i></i><span>Chosen to go with the food</span></li></ul></div>
+            </div>
+          </div>
+          <p class="menu-note">A taste of the menu. Full menu and prices at the restaurant.</p>
         </div>
       </div>
     </section>
 
-    <section class="evening container" id="evening">
-      <div class="sec-head reveal">
-        <p class="eyebrow">The menu</p>
-        <h2>An evening, <em>course by course.</em></h2>
-        <p class="sub">Tap a course to see a taste of it.</p>
+    <section class="proof" aria-label="At a glance">
+      <div class="container proof-grid">
+        <div class="stat reveal"><b>4.8</b><span class="stars" aria-hidden="true">★★★★★</span><small>Rated on Google</small></div>
+        <div class="stat reveal"><b>91</b><small>Google reviews</small></div>
+        <div class="stat reveal"><b>6<sup>pm</sup></b><small>Evenings from</small></div>
+        <div class="stat reveal"><b><em>Dine in</em></b><small>or take away</small></div>
       </div>
-      <div class="courses reveal" role="tablist" aria-label="Courses">
-        <button role="tab" id="t-ant" aria-controls="p-ant" aria-selected="true"><span>I</span>Antipasti</button>
-        <button role="tab" id="t-pas" aria-controls="p-pas" aria-selected="false" tabindex="-1"><span>II</span>Pasta fresca</button>
-        <button role="tab" id="t-sec" aria-controls="p-sec" aria-selected="false" tabindex="-1"><span>III</span>Secondi</button>
-        <button role="tab" id="t-dol" aria-controls="p-dol" aria-selected="false" tabindex="-1"><span>IV</span>Dolci</button>
-        <button role="tab" id="t-bev" aria-controls="p-bev" aria-selected="false" tabindex="-1"><span>V</span>Bere</button>
-      </div>
-      <div class="panels reveal">
-        <div class="panel" role="tabpanel" id="p-ant" aria-labelledby="t-ant"><h3>To begin</h3><ul><li><b>Burrata</b><span>Soft, creamy and simple, the way it should be</span></li><li><b>Calamari</b><span>A favourite to share at the table</span></li></ul></div>
-        <div class="panel" role="tabpanel" id="p-pas" aria-labelledby="t-pas" hidden><h3>Made fresh</h3><ul><li><b>Tagliatelle</b><span>Rolled fresh, the heart of the menu</span></li><li><b>Fresh pasta of the day</b><span>Ask what the kitchen is making tonight</span></li></ul></div>
-        <div class="panel" role="tabpanel" id="p-sec" aria-labelledby="t-sec" hidden><h3>Main courses</h3><ul><li><b>From the kitchen</b><span>Main courses made with ingredients from Italy and local artisans</span></li></ul></div>
-        <div class="panel" role="tabpanel" id="p-dol" aria-labelledby="t-dol" hidden><h3>To finish</h3><ul><li><b>Tiramisù</b><span>The Italian classic</span></li><li><b>Sicilian blood orange sorbet</b><span>Bright and refreshing</span></li></ul></div>
-        <div class="panel" role="tabpanel" id="p-bev" aria-labelledby="t-bev" hidden><h3>To drink</h3><ul><li><b>Spritz</b><span>The perfect start to the evening</span></li><li><b>Negroni</b><span>Bitter, bold, Italian</span></li><li><b>Wine list</b><span>Chosen to go with the food</span></li></ul></div>
-      </div>
-      <p class="menu-note reveal">Full menu and prices at the restaurant.</p>
     </section>
 
     <section class="book" id="book">
       <div class="container book-grid">
-        <div class="reveal">
-          <p class="eyebrow">Reservations</p>
+        <div class="book-intro reveal">
+          <p class="eyebrow"><span class="num">III</span>Reservations</p>
           <h2>Book your <em>table.</em></h2>
           <p>Choose a night, a time and how many of you. We'll show you the quickest way to confirm.</p>
-          <p class="call">Or call us: <a href="tel:+442087887733">020 8788 7733</a></p>
+          <div class="call-card">
+            <span>Prefer to talk?</span>
+            <a href="tel:+442087887733">020 8788 7733</a>
+          </div>
         </div>
         <form class="booking reveal" id="booking" novalidate>
+          <p class="form-title">Request a table</p>
           <label>Date<input type="date" id="b-date" required></label>
           <label>Guests
             <select id="b-guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8+</option></select>
           </label>
           <fieldset class="times"><legend>Time</legend><div id="b-times"></div></fieldset>
-          <button class="btn" type="submit">Request this table</button>
+          <button class="btn btn-gold" type="submit">Request this table</button>
           <div class="summary" role="status" aria-live="polite"></div>
         </form>
       </div>
@@ -134,21 +184,35 @@
     <section class="visit" id="visit">
       <div class="container visit-grid">
         <div class="reveal">
-          <p class="eyebrow">Visit</p>
+          <p class="eyebrow"><span class="num">IV</span>Visit</p>
           <h2>277 Upper Richmond Road, <em>Putney.</em></h2>
           <p class="visit-sub">London SW15 6SP. Evenings from 6pm. Dine in or take away.</p>
           <ul class="contact">
+            <li><span>Address</span><b>277 Upper Richmond Rd, SW15 6SP</b></li>
+            <li><span>Evenings</span><b>From 6pm</b></li>
             <li><span>Telephone</span><a href="tel:+442087887733">020 8788 7733</a></li>
             <li><span>Directions</span><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Ostuni+277+Upper+Richmond+Rd+London+SW15+6SP" target="_blank" rel="noopener">Open in Maps</a></li>
           </ul>
         </div>
-        <div class="visit-media reveal">
-          <figure class="storefront"><img src="img/storefront.jpg" alt="The Ostuni restaurant front on Upper Richmond Road, with its dark green awning and warm lights" loading="lazy" width="722" height="368"></figure>
-          <div class="map"><iframe title="Map: 277 Upper Richmond Rd, London SW15 6SP" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Ostuni+Italian+Restaurant,+277+Upper+Richmond+Rd,+London+SW15+6SP&amp;output=embed"></iframe></div>
-        </div>
+        <div class="map reveal"><iframe title="Map: 277 Upper Richmond Rd, London SW15 6SP" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Ostuni+Italian+Restaurant,+277+Upper+Richmond+Rd,+London+SW15+6SP&amp;output=embed"></iframe></div>
       </div>
     </section>
   </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-line">Fresh pasta. <em>Family recipes.</em> Long Italian evenings.</p>
+      <a href="#book" class="btn btn-gold">Book a table</a>
+      <div class="footer-grid">
+        <div class="logo logo-light"><span class="logo-word">OSTUNI</span><span class="logo-sub">Italian restaurant</span></div>
+        <p>277 Upper Richmond Road<br>Putney, London SW15 6SP</p>
+        <p>Evenings from 6pm<br><a href="tel:+442087887733">020 8788 7733</a></p>
+        <nav aria-label="Footer"><a href="#story">Our story</a><a href="#evening">The menu</a><a href="#visit">Visit</a></nav>
+      </div>
+      <p class="credit">Concept website by Natan Souza. Not the official website of the restaurant.</p>
+    </div>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
